@@ -1,9 +1,10 @@
 # Hi, I'm David
 
-Telecommunications Engineering student at the University of Seville, working
-towards a junior Cloud / DevOps / SRE role. I learn by building small
-infrastructure projects that are tested, documented and honest about their
-limits.
+Telecommunications Engineering student (Network & Telematics track) at the
+University of Seville, heading towards infrastructure and cloud engineering
+with a strong networking focus. I build and break infrastructure in my home
+lab to learn how real systems run and fail, and I document every project:
+tests, runbooks and honest limits.
 
 ## Featured projects
 
@@ -26,9 +27,11 @@ postmortem template.
 - **Observability:** Grafana, alerting with state and cooldown
 - **Quality and security:** shellcheck, ruff, bats, pytest, gitleaks, least privilege
 
-## Currently learning
+## Now
 
-AWS · Terraform · Kubernetes · Prometheus
+- **Next up:** an IT lab for a small company: Windows Server and Active Directory, Microsoft 365 and Entra ID, WireGuard, tested backups and monitoring
+- **Learning:** Windows Server · Microsoft 365 / Entra ID · PowerShell · Prometheus
+- **Languages:** Spanish (native) · English (B2-C1)
 
 ## Contact
 
